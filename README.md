@@ -1,6 +1,6 @@
-# Blue Archive Fonts
+# Blue Archive Assets
 
-Blue Archive (蔚蓝档案) 官方使用的品牌字体集，提取自 bluearchive-cn.com。
+Blue Archive (蔚蓝档案) 官方品牌资产集（字体 + 图片），提取自 bluearchive-cn.com。
 
 ## 字体列表
 
@@ -26,18 +26,26 @@ Blue Archive (蔚蓝档案) 官方使用的品牌字体集，提取自 bluearchi
 
 > ⚠️ Gilroy-ExtraBold 因悠星 CDN 过期无法获取，推荐用 `Montserrat ExtraBold` 替代。
 
+## 图片
+
+BA 封面/壁纸图（`img/` 目录），横版 1920x1080 与竖版 1080x1920 各 8 张。
+
+```
+https://cdn.jsdelivr.net/gh/xfcnl/ba-assets@main/img/<file>
+```
+
 ## 使用方式
 
 ### jsDelivr CDN
 ```
-https://cdn.jsdelivr.net/gh/xfcnl/ba-fonts@main/<fontfile>
+https://cdn.jsdelivr.net/gh/xfcnl/ba-assets@main/<fontfile>
 ```
 
 ### 示例
 ```css
 @font-face {
   font-family: 'FZLanJQ_Cu';
-  src: url('https://cdn.jsdelivr.net/gh/xfcnl/ba-fonts@main/FZLanJQ_Cu.ttf');
+  src: url('https://cdn.jsdelivr.net/gh/xfcnl/ba-assets@main/FZLanJQ_Cu.ttf');
   font-display: swap;
 }
 ```
