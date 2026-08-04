@@ -1,2 +1,10 @@
-*.ttf filter=lfs diff=lfs merge=lfs -text
-*.otf filter=lfs diff=lfs merge=lfs -text
+# 字体/图片直接以普通文件存储（jsDelivr CDN 不支持 Git LFS 指针）
+*.ttf filter=
+*.otf filter=
+*.woff2 filter=
+*.png filter=
+*.jpg filter=
+*.jpeg filter=
+*.webp filter=
+*.gif filter=
+*.svg filter=
